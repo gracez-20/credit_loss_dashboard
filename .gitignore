@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+env/
+
+# Excel temp files
+~$*.xlsx
+
+# Mac system files
+.DS_Store
